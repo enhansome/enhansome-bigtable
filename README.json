@@ -17,11 +17,11 @@
                 "id": 19608522,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:59:44Z",
-                "open_issues": 442,
+                "last_commit": "2026-11-28T06:09:40Z",
+                "open_issues": 443,
                 "owner": "googleapis",
                 "repo": "google-cloud-go",
-                "stars": 4557,
+                "stars": 4558,
                 "topics": [
                   "cloud-bigquery",
                   "cloud-datastore",
@@ -71,11 +71,11 @@
                 "id": 111860063,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:13:53Z",
+                "last_commit": "2026-11-29T00:24:59Z",
                 "open_issues": 226,
                 "owner": "googleapis",
                 "repo": "google-cloud-cpp",
-                "stars": 663,
+                "stars": 664,
                 "topics": [
                   "bigtable",
                   "cloud",
@@ -701,7 +701,7 @@
                 "open_issues": 345,
                 "owner": "apache",
                 "repo": "accumulo",
-                "stars": 1186,
+                "stars": 1187,
                 "topics": [
                   "accumulo",
                   "big-data",
@@ -802,7 +802,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:05:16.419Z",
+    "last_updated": "2026-11-29T01:52:04.165Z",
     "original_repository_info": {
       "archived": false,
       "description": ":zap: Delightful list of Google Bigtable resources, packages and interesting finds.",
