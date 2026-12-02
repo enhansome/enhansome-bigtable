@@ -42,10 +42,10 @@ A curated list of tools that will help you when working with or building on-top 
 
 ### Official Client Libraries
 
-* [Go](https://github.com/googleapis/google-cloud-go/tree/master/bigtable) ⭐ 4,559 | 🐛 439 | 🌐 Go | 📅 2026-12-01 - Official implementation of the Google Cloud Bigtable Go client.
-* [C#](https://github.com/googleapis/google-cloud-dotnet) ⭐ 1,098 | 🐛 36 | 🌐 C# | 📅 2026-11-30 - Official implementation of the Google Cloud Bigtable .NET client.
-* [C++](https://github.com/GoogleCloudPlatform/google-cloud-cpp/tree/master/google/cloud/bigtable) ⭐ 664 | 🐛 229 | 🌐 C++ | 📅 2026-12-01 - Official implementation of the Google Cloud Bigtable C++ client.
-* [HBase Java](https://github.com/GoogleCloudPlatform/cloud-bigtable-client) ⭐ 184 | 🐛 218 | 🌐 Java | 📅 2026-11-30 - Official Java libraries and HBase client extensions for accessing Google Cloud Bigtable.
+* [Go](https://github.com/googleapis/google-cloud-go/tree/master/bigtable) ⭐ 4,559 | 🐛 439 | 🌐 Go | 📅 2026-12-02 - Official implementation of the Google Cloud Bigtable Go client.
+* [C#](https://github.com/googleapis/google-cloud-dotnet) ⭐ 1,098 | 🐛 36 | 🌐 C# | 📅 2026-12-02 - Official implementation of the Google Cloud Bigtable .NET client.
+* [C++](https://github.com/GoogleCloudPlatform/google-cloud-cpp/tree/master/google/cloud/bigtable) ⭐ 664 | 🐛 236 | 🌐 C++ | 📅 2026-12-02 - Official implementation of the Google Cloud Bigtable C++ client.
+* [HBase Java](https://github.com/GoogleCloudPlatform/cloud-bigtable-client) ⭐ 184 | 🐛 215 | 🌐 Java | 📅 2026-12-01 - Official Java libraries and HBase client extensions for accessing Google Cloud Bigtable.
 * [Node.js](https://github.com/googleapis/nodejs-bigtable) ⚠️ Archived - Official implementation of the Google Cloud Bigtable Node.js client.
 * [Java](https://github.com/googleapis/java-bigtable) ⚠️ Archived - Official implementation of the Google Cloud Bigtable Java client.
 * [Python](https://github.com/googleapis/python-bigtable) ⚠️ Archived - Official implementation of the Google Cloud Bigtable python client.
@@ -76,7 +76,7 @@ A curated list of tools that will help you when working with or building on-top 
 ### Databases
 
 * [Janusgraph](https://github.com/JanusGraph/janusgraph) ⭐ 5,873 | 🐛 586 | 🌐 Java | 📅 2026-10-28 - Open-source, distributed graph database that can use Bigtable as its storage layer.
-* [GeoMesa](https://github.com/locationtech/geomesa) ⭐ 1,500 | 🐛 181 | 🌐 Scala | 📅 2026-12-01 - Suite of tools for working with big geo-spatial data in a distributed fashion, that can leverage Bigtable as its backend.
+* [GeoMesa](https://github.com/locationtech/geomesa) ⭐ 1,500 | 🐛 180 | 🌐 Scala | 📅 2026-12-02 - Suite of tools for working with big geo-spatial data in a distributed fashion, that can leverage Bigtable as its backend.
 * [Heroic](https://github.com/spotify/heroic) ⚠️ Archived - Scalable time series database based on Bigtable, Cassandra, and Elasticsearch.
 * [GeoWave](https://github.com/locationtech/geowave) ⭐ 528 | 🐛 78 | 🌐 Java | 📅 2026-11-04 - Tool that provides geospatial and temporal indexing on top of Accumulo, HBase, Bigtable, Cassandra, and DynamoDB.
 * [HGraphDB](https://github.com/rayokota/hgraphdb) ⭐ 263 | 🐛 12 | 🌐 Java | 📅 2026-04-29 - Client layer for using HBase (Bigtable) as a graph database.
@@ -141,4 +141,4 @@ If your package or repository is mentioned in this list feel free to add the Awe
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
